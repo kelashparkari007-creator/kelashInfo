@@ -1,0 +1,993 @@
+/* =====================================================================
+   KELASH PORTFOLIO - DESIGN FILE (Navy, White and Gold)
+
+   Table of contents (search for the name):
+     COLORS          change the colors here (top of the file)
+     BASE            fonts and general rules
+     NAVIGATION      top menu           (HTML Section 1)
+     HOME            hero area          (HTML Section 2)
+     ABOUT / SKILLS / EDUCATION         (HTML Sections 3, 4, 5)
+     PROJECTS        project cards      (HTML Section 6)
+     CERTIFICATES    gallery + viewer   (HTML Sections 7, 10)
+     CONTACT         contact + form     (HTML Section 8)
+     FOOTER / ANIMATIONS
+   ===================================================================== */
+
+
+/* =====================================================================
+   COLORS
+   ===================================================================== */
+
+/* Light theme (default) */
+:root {
+  --bg: #fff;
+  --alt: #f3f6fc;
+  --card: #fff;
+  --line: rgba(11, 27, 58, .13);
+  --tx: #0b1b3a;
+  --mute: #55627f;
+  --a: #8a6508;
+  --gold: #c9a24a;
+  --on: #0b1b3a;
+  --sh: 0 12px 34px rgba(11, 27, 58, .1);
+
+  color-scheme: light;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Dark theme - when the phone/computer is set to dark mode */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #07122b;
+    --alt: #0b1a3d;
+    --card: rgba(255, 255, 255, .05);
+    --line: rgba(255, 255, 255, .14);
+    --tx: #f5f7ff;
+    --mute: #a9b4d0;
+    --a: #e3bb62;
+    --sh: 0 14px 40px rgba(0, 0, 0, .35);
+
+    color-scheme: dark;
+  }
+}
+
+/* Dark theme - when the user clicks the theme button */
+:root[data-theme="dark"] {
+  --bg: #07122b;
+  --alt: #0b1a3d;
+  --card: rgba(255, 255, 255, .05);
+  --line: rgba(255, 255, 255, .14);
+  --tx: #f5f7ff;
+  --mute: #a9b4d0;
+  --a: #e3bb62;
+  --sh: 0 14px 40px rgba(0, 0, 0, .35);
+
+  color-scheme: dark;
+}
+
+/* Always-dark sections (add class "dk" in HTML) */
+.dk {
+  --bg: #0a1a3a;
+  --card: rgba(255, 255, 255, .07);
+  --line: rgba(255, 255, 255, .16);
+  --tx: #f5f7ff;
+  --mute: #aab5d2;
+  --a: #e3bb62;
+  --sh: 0 18px 50px rgba(0, 0, 0, .4);
+
+  background: var(--bg);
+  color: var(--tx);
+}
+
+
+/* =====================================================================
+   BASE
+   ===================================================================== */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(76px + env(safe-area-inset-top, 0px));
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--tx);
+  font: 400 16px/1.65 Manrope, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Fraunces, Georgia, serif;
+  margin: 0;
+  line-height: 1.15;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  color: var(--mute);
+  font-size: .8rem;
+}
+
+.bt {
+  font-size: 1.1rem;
+  margin-bottom: 18px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* Page width container */
+.wrap {
+  width: min(1120px, 92%);
+  margin: auto;
+}
+
+section {
+  padding: 90px 0;
+}
+
+section.alt {
+  background: var(--alt);
+}
+
+/* Section headings with small gold line below */
+h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  margin-bottom: 10px;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--gold);
+  margin-top: 12px;
+}
+
+.sub {
+  color: var(--mute);
+  max-width: 58ch;
+  margin: 0 0 34px;
+}
+
+/* Glass card look */
+.glass {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: var(--sh);
+}
+
+
+/* =====================================================================
+   NAVIGATION
+   ===================================================================== */
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  padding: calc(10px + env(safe-area-inset-top, 0px)) 4% 10px;
+  background: rgba(10, 26, 58, .92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+
+.nb {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1120px;
+  margin: auto;
+  gap: 12px;
+}
+
+.logo {
+  font: 700 1.25rem Fraunces, serif;
+  text-decoration: none;
+}
+
+.logo b {
+  color: var(--gold);
+}
+
+/* Menu links */
+.links {
+  display: flex;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.links a {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 99px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .9rem;
+  color: var(--mute);
+  transition: .25s;
+}
+
+/* Hover and active (current section) link */
+.links a:hover,
+.links a.on {
+  color: var(--gold);
+  box-shadow: inset 0 0 0 1px var(--gold);
+}
+
+/* Round icon button (theme and menu) */
+.ib {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--tx);
+  cursor: pointer;
+  font-size: 1.05rem;
+}
+
+/* Mobile menu button is hidden on desktop */
+#menu {
+  display: none;
+}
+
+/* Mobile menu (screen smaller than 860px) */
+@media (max-width: 860px) {
+  #menu {
+    display: inline-block;
+  }
+
+  .links {
+    position: fixed;
+    top: calc(64px + env(safe-area-inset-top, 0px));
+    left: 4%;
+    right: 4%;
+    flex-direction: column;
+    padding: 12px;
+    background: #0a1a3a;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    box-shadow: var(--sh);
+    transform: translateY(-14px);
+    opacity: 0;
+    pointer-events: none;
+    transition: .3s;
+  }
+
+  /* When menu is opened */
+  .links.open {
+    transform: none;
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+
+/* =====================================================================
+   HOME (hero area)
+   ===================================================================== */
+
+#home {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding: 110px 0 70px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(55vmax 55vmax at 85% 5%, rgba(201, 162, 74, .22), transparent 60%),
+    linear-gradient(160deg, #102a5c, #060f26);
+}
+
+/* Grid lines on the background */
+#home::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(rgba(255, 255, 255, .06) 1px, transparent 1px) 0 0 / 56px 56px,
+    linear-gradient(90deg, rgba(255, 255, 255, .06) 1px, transparent 1px) 0 0 / 56px 56px;
+  -webkit-mask: radial-gradient(ellipse at 60% 40%, #000 10%, transparent 70%);
+  mask: radial-gradient(ellipse at 60% 40%, #000 10%, transparent 70%);
+}
+
+/* Two columns: text on left, picture on right */
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 40px;
+  align-items: center;
+}
+
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero .btns {
+    justify-content: center;
+  }
+
+  .pic {
+    order: -1;
+  }
+}
+
+/* Small label above the name */
+.tag {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 99px;
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--gold);
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+
+/* Blinking dot inside the label */
+.tag i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 12px var(--gold);
+  animation: pl 1.8s infinite;
+}
+
+@keyframes pl {
+  50% {
+    opacity: .3;
+  }
+}
+
+h1 {
+  font-size: clamp(3rem, 9vw, 5.6rem);
+  margin: 18px 0 10px;
+  color: #fff;
+}
+
+/* Typing text (Frontend Developer ...) */
+.role {
+  font: 600 clamp(1.05rem, 2.6vw, 1.4rem) Manrope;
+  color: var(--mute);
+  min-height: 2em;
+}
+
+.role span,
+.role::after {
+  color: var(--gold);
+}
+
+/* Blinking cursor after the typing text */
+.role::after {
+  content: "|";
+  margin-left: 2px;
+  animation: pl 1s infinite;
+}
+
+/* Buttons row */
+.btns {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 24px;
+  border-radius: 99px;
+  font-weight: 800;
+  text-decoration: none;
+  border: 1px solid var(--line);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: .95rem;
+  color: var(--tx);
+  background: var(--card);
+  transition: transform .25s, box-shadow .25s;
+}
+
+/* Gold main button (class "p" = primary) */
+.btn.p {
+  background: linear-gradient(120deg, #e8c777, #c9a24a);
+  border-color: transparent;
+  color: #0b1b3a;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(201, 162, 74, .35);
+}
+
+/* Profile picture area */
+.pic {
+  position: relative;
+  width: min(340px, 78vw);
+  aspect-ratio: 1;
+  margin: auto;
+}
+
+/* Rotating gold ring around the picture */
+.ring {
+  position: absolute;
+  inset: -14px;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, #e8c777, transparent 35%, #fff 62%, transparent 80%, #e8c777);
+  animation: sp 8s linear infinite;
+  -webkit-mask: radial-gradient(circle, transparent 62%, #000 63%);
+  mask: radial-gradient(circle, transparent 62%, #000 63%);
+}
+
+@keyframes sp {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Round face frame */
+.face {
+  position: absolute;
+  inset: 6%;
+  border-radius: 50%;
+  overflow: hidden;
+  background: linear-gradient(160deg, #17356f, #0a1a3a);
+  border: 1px solid var(--line);
+  display: grid;
+  place-items: center;
+  box-shadow: var(--sh);
+}
+
+.face img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Floating skill chips around the picture */
+.chip {
+  position: absolute;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: .8rem;
+  animation: fl 5s ease-in-out infinite;
+  background: #fff;
+  color: #0b1b3a;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .3);
+}
+
+@keyframes fl {
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+
+/* =====================================================================
+   ABOUT / SKILLS / EDUCATION
+   ===================================================================== */
+
+/* Two column layouts: .ab = About, .sk = Skills, .ct = Contact */
+.ab,
+.sk,
+.ct {
+  display: grid;
+  gap: 26px;
+}
+
+.ab {
+  grid-template-columns: 1.3fr 1fr;
+}
+
+.sk {
+  grid-template-columns: 1.4fr 1fr;
+}
+
+.ct {
+  grid-template-columns: .8fr 1.2fr;
+}
+
+/* One column on mobile */
+@media (max-width: 860px) {
+  .ab,
+  .sk,
+  .ct {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ab > .glass,
+.sk > .glass,
+.ct > .glass {
+  padding: 28px;
+}
+
+/* Number boxes (About section) */
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.stat {
+  padding: 20px;
+  text-align: center;
+  border-top: 3px solid var(--gold);
+}
+
+.stat b {
+  display: block;
+  font: 700 2rem Fraunces, serif;
+  color: var(--a);
+}
+
+.stat span {
+  color: var(--mute);
+  font-size: .88rem;
+}
+
+/* Skill bars */
+.bar {
+  margin-bottom: 16px;
+}
+
+/* Skill name and percentage row */
+.bar div:first-child {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: .92rem;
+  margin-bottom: 6px;
+}
+
+/* Empty bar (track) */
+.trk {
+  height: 9px;
+  border-radius: 9px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+/* Filled part (width is set by JavaScript) */
+.trk i {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: 9px;
+  background: linear-gradient(90deg, #0b1b3a, var(--gold));
+  transition: width 1.4s cubic-bezier(.2, .8, .2, 1);
+}
+
+/* Education timeline */
+.tl {
+  position: relative;
+  padding-left: 30px;
+  display: grid;
+  gap: 18px;
+}
+
+/* Vertical line */
+.tl::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: linear-gradient(var(--gold), transparent);
+}
+
+.ed {
+  padding: 20px 24px;
+  position: relative;
+}
+
+/* Round dot on the timeline line */
+.ed::before {
+  content: "";
+  position: absolute;
+  left: -29px;
+  top: 26px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 3px solid var(--gold);
+}
+
+.ed small {
+  color: var(--a);
+  font-weight: 800;
+}
+
+.ed h3 {
+  font-size: 1.15rem;
+  margin: 4px 0;
+}
+
+.ed p {
+  margin: 0;
+  color: var(--mute);
+}
+
+
+/* =====================================================================
+   PROJECTS
+   ===================================================================== */
+
+/* Cards grid - auto adjusts to screen size */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 22px;
+}
+
+/* Project card */
+.pc {
+  overflow: hidden;
+  transition: transform .35s, box-shadow .35s;
+}
+
+.pc:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 50px rgba(201, 162, 74, .28);
+}
+
+/* Image box of the project card */
+.shot {
+  aspect-ratio: 16 / 10;
+  display: grid;
+  place-items: center;
+  font-size: 2.6rem;
+  background: linear-gradient(135deg, #17356f, #0a1a3a);
+  overflow: hidden;
+  position: relative;
+}
+
+/* FIXED: "contain" shows the FULL picture (before it was "cover" which cut it) */
+.shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Text area of the card (title, text, tags, buttons) */
+.pb {
+  padding: 20px 22px 24px;
+}
+
+.pc h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.pc p {
+  color: var(--mute);
+  font-size: .92rem;
+  margin: 0 0 14px;
+}
+
+/* Technology tags (HTML, CSS, JavaScript ...) */
+.tg {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.tg span {
+  font-size: .75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 99px;
+  border: 1px solid var(--gold);
+  color: var(--a);
+}
+
+/* Live demo and Source code buttons */
+.pc .btn {
+  padding: 8px 16px;
+  font-size: .82rem;
+  margin: 0 6px 10px 0;
+  gap: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+/* Disabled button (no link yet) */
+.pc .btn[aria-disabled=true] {
+  opacity: .5;
+  pointer-events: none;
+}
+
+
+/* =====================================================================
+   CERTIFICATES
+   ===================================================================== */
+
+/* Certificates grid */
+.gl {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+/* Certificate card (it is a button) */
+.cert {
+  cursor: pointer;
+  overflow: hidden;
+  padding: 0;
+  text-align: left;
+  color: var(--tx);
+  font-family: inherit;
+  transition: transform .35s, box-shadow .35s;
+}
+
+.cert:hover {
+  transform: translateY(-8px) rotate(-1deg);
+  box-shadow: 0 24px 50px rgba(201, 162, 74, .28);
+}
+
+/* Certificate image box */
+.cert .ph {
+  aspect-ratio: 4 / 3;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #17356f, #0a1a3a);
+  font-size: 2.6rem;
+  overflow: hidden;
+}
+
+/* FIXED: "contain" so the full certificate is visible */
+.cert .ph img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Certificate title area */
+.cert .t {
+  padding: 14px 18px;
+  border-top: 3px solid var(--gold);
+}
+
+.cert b {
+  display: block;
+  font-size: .95rem;
+}
+
+.cert span {
+  font-size: .8rem;
+  color: var(--mute);
+}
+
+/* Lightbox (big certificate viewer) */
+#lb {
+  position: fixed;
+  inset: 0;
+  z-index: 99;
+  background: rgba(3, 8, 22, .88);
+  display: none;
+  place-items: center;
+  padding: 20px;
+}
+
+/* Lightbox visible */
+#lb.on {
+  display: grid;
+}
+
+#lb .box {
+  max-width: 720px;
+  width: 100%;
+  padding: 18px;
+  animation: pop .3s;
+  color: var(--tx);
+  background: var(--bg);
+}
+
+@keyframes pop {
+  from {
+    transform: scale(.92);
+    opacity: 0;
+  }
+}
+
+#lb .ph {
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 4rem;
+  background: var(--alt);
+  overflow: hidden;
+}
+
+#lb .ph img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+
+/* =====================================================================
+   CONTACT
+   ===================================================================== */
+
+/* Contact info row (email, phone, ...) */
+.ci {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  text-decoration: none;
+  transition: .25s;
+}
+
+.ci:hover {
+  transform: translateX(6px);
+  border-color: var(--gold);
+}
+
+.ci span {
+  font-size: 1.4rem;
+}
+
+.ci small {
+  display: block;
+  color: var(--mute);
+}
+
+.ci b {
+  word-break: break-all;
+}
+
+/* Gold highlighted box */
+.gf {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 18px;
+  border-radius: 16px;
+  background: rgba(201, 162, 74, .12);
+  border: 1px solid var(--gold);
+  margin-bottom: 22px;
+}
+
+.gf b {
+  display: block;
+}
+
+.gf small {
+  color: var(--mute);
+}
+
+/* Google form (iframe) */
+.frm iframe {
+  width: 100%;
+  height: 680px;
+  border: 0;
+  border-radius: 14px;
+  background: #fff;
+  display: block;
+  margin-top: 16px;
+}
+
+
+/* =====================================================================
+   FOOTER / ANIMATIONS
+   ===================================================================== */
+
+footer {
+  text-align: center;
+  padding: 40px 0;
+  font-size: .9rem;
+  color: var(--mute);
+  border-top: 1px solid var(--line);
+}
+
+/* Reveal animation: element slides up when you scroll to it */
+.rv {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity .8s, transform .8s;
+}
+
+.rv.in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Turn off animations for people who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .rv {
+    opacity: 1;
+    transform: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+/* ===== HOVER EFFECTS: project cards + certificate cards ===== */
+
+/* 1. Smooth transition (fade-in animation bhi chalta rahega) */
+.pc.rv.in,
+.cert.rv.in{
+  transition:opacity .8s ease,transform .35s ease,box-shadow .35s ease,border-color .35s ease;
+}
+
+/* 2. Mouse upar aaye to card oopar uthe, gold border aur glow aaye */
+.pc.rv.in:hover,
+.cert.rv.in:hover{
+  transform:translateY(-10px);
+  border-color:var(--gold);
+  box-shadow:0 26px 50px rgba(201,162,74,.35);
+}
+
+/* 3. Card ke andar image halki si zoom ho */
+.shot,
+.cert .ph{overflow:hidden}
+.shot img,
+.cert .ph img{transition:transform .6s ease}
+.pc:hover .shot img,
+.cert:hover .ph img{transform:scale(1.08)}
+
+/* 4. Title ka rang gold ho jaye */
+.pc h3,
+.cert b{transition:color .3s ease}
+.pc:hover h3,
+.cert:hover b{color:var(--a)}
+/* ===== SOCIAL MEDIA LINKS (Contact section) ===== */
+.sm-t{font-size:1.05rem;margin:22px 0 12px}
+.social{display:flex;gap:12px;flex-wrap:wrap}
+.sc{display:flex;align-items:center;gap:10px;padding:12px 18px;border-radius:14px;border:1px solid var(--line);text-decoration:none;font-weight:700;transition:transform .3s,background .3s,border-color .3s,box-shadow .3s}
+.sc svg{width:22px;height:22px;fill:currentColor}
+.sc:hover{transform:translateY(-4px);color:#fff;box-shadow:0 12px 26px rgba(0,0,0,.3)}
+.sc.fb:hover{background:#1877f2;border-color:#1877f2}
+.sc.li:hover{background:#0a66c2;border-color:#0a66c2}
