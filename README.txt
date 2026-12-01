@@ -28,3 +28,28 @@ GOOGLE FORM
 FREE HOSTING
   Netlify Drop (app.netlify.com/drop): drag the whole folder.
   GitHub Pages: upload the files to a repository, then Settings > Pages.
+
+PROJECT LINKS (live demo + source code)
+  1. Upload each project to its own GitHub repository (Public) and turn on
+     Settings > Pages for it. Repo names used by default:
+     qr-code-generator, receipt-generator, interactive-map-pk, student-smart-planner
+     (change data-repo in index.html if your names differ).
+  2. In index.html, Section 6, write your username: data-github="your-username"
+  3. Done. Both buttons on every card work by themselves.
+
+PUT THE PORTFOLIO ONLINE SO EVERYONE CAN SEE IT
+  Create a GitHub repository named  your-username.github.io  and upload all files.
+  Link: https://your-username.github.io
+
+NEW FEATURES (where to edit)
+  SEO / share preview : top of index.html (<head>). Replace YOUR-USERNAME 3 times after going live.
+  WhatsApp button     : bottom of index.html, just before the <script> line.
+  Experience          : index.html, Section 5 (second timeline).
+  Project filter      : index.html, Section 6 (buttons above the cards).
+  Social links        : index.html, Section 8 (Facebook and LinkedIn, replace YOUR-PROFILE).
+
+DATA SCIENCE FOCUS (first priority)
+  index.html, Section 2B: goal text, Excel list and the 6-card learning path.
+  Edit the Excel list so it matches what you really did. Change a card badge
+  (now / next / plan) as you learn Python, SQL, and so on.
+  Frontend Developer stays as the second skill (Hero, About, Skills, Projects).

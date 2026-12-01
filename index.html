@@ -3,8 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Kelash, Computer Science student and frontend developer from Naukot, Sindh.">
-<title>Kelash | Frontend Developer Portfolio</title>
+<meta name="description" content="Kelash, Computer Science student from Naukot, Sindh. Aspiring data scientist with Excel skills, and a frontend developer.">
+<title>Kelash | Aspiring Data Scientist and Frontend Developer</title>
+
+<!-- SEO AND SHARE PREVIEW (shows a nice card when the link is sent on WhatsApp, LinkedIn, Facebook)
+     The two links below already use your GitHub address. Change them only if your link changes.
+     og:image must be a full https link to your photo. -->
+<meta name="author" content="Kelash">
+<meta name="keywords" content="Kelash, data science, aspiring data scientist, Excel, data analysis, frontend developer, portfolio, HTML, CSS, JavaScript, Computer Science student, Naukot, Sindh, Pakistan">
+<meta name="theme-color" content="#0a1a3a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kelash | Aspiring Data Scientist and Frontend Developer">
+<meta property="og:description" content="Computer Science student from Naukot, Sindh. Aspiring data scientist working with Excel, and a frontend developer building responsive websites.">
+<meta property="og:url" content="https://kelashparkari007-creator.github.io/Kelash_Portfolio/">
+<meta property="og:image" content="https://kelashparkari007-creator.github.io/Kelash_Portfolio/images/profile.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a1a3a'/%3E%3Ctext x='50' y='70' font-size='64' text-anchor='middle' fill='%23c9a24a' font-family='Georgia,serif' font-weight='700'%3EK%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Kelash","jobTitle":"Aspiring Data Scientist, Frontend Developer and Computer Science Student","email":"kelashparkari007@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Naukot","addressRegion":"Sindh","addressCountry":"PK"},"alumniOf":"Sindh Agriculture University, Tando Jam"}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
@@ -15,13 +32,14 @@
      QUICK MAP OF THIS FILE (search for the number, e.g. "SECTION 5")
        1. NAVIGATION   top menu bar
        2. HOME         name, photo, buttons
+      2B. DATA SCIENCE FOCUS  (my first priority: goal, Excel work, learning path)
        3. ABOUT        short intro + numbers
        4. SKILLS       skill bars + languages
-       5. EDUCATION    timeline
-       6. PROJECTS     4 project cards
+       5. EDUCATION    education timeline + EXPERIENCE timeline
+       6. PROJECTS     filter buttons + 4 project cards
        7. CERTIFICATES 7 certificate cards (click = big view)
        8. CONTACT      contact details + Google Form
-       9. FOOTER
+       9. FOOTER       + green WhatsApp button (floating, bottom right)
       10. IMAGE VIEWER popup used by certificates
      Design/colors: css/style.css      Animations/behaviour: js/main.js
      ===================================================================== -->
@@ -34,6 +52,7 @@
   <a class="logo" href="#home">Kelash<b>.</b></a>
   <ul class="links" id="links">
     <li><a href="#home">Home</a></li>
+    <li><a href="#datascience">Data Science</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#education">Education</a></li>
@@ -53,12 +72,13 @@
      - CV button: put your PDF in files/, then delete the word "hidden". -->
 <section id="home" class="dk"><div class="wrap hero">
   <div>
-    <span class="tag"><i></i>Open to internships and freelance work</span>
+    <span class="tag"><i></i>Open to data science internships and learning opportunities</span>
     <h1>Kelash</h1>
-    <div class="role">Computer Science Student · <span id="typed" data-roles="Frontend Developer|HTML, CSS and JavaScript|Problem Solver|Future Software Engineer"></span></div>
-    <p class="sub" style="margin-top:14px">From Naukot, Sindh. I build clean, fast and responsive websites that work on every device. Currently studying BS Computer Science at Sindh Agriculture University, Tando Jam.</p>
+    <div class="role">Computer Science Student · <span id="typed" data-roles="Aspiring Data Scientist|Excel and Data Analysis|Frontend Developer|HTML, CSS and JavaScript"></span></div>
+    <p class="sub" style="margin-top:14px">From Naukot, Sindh. My goal is a career in data science, and I am building that path with Excel and data analysis. Alongside it, I work as a frontend developer creating clean, responsive websites. Studying BS Computer Science at Sindh Agriculture University, Tando Jam.</p>
     <div class="btns">
-      <a class="btn p" href="#projects">View my projects</a>
+      <a class="btn p" href="#datascience">My data science path</a>
+      <a class="btn" href="#projects">View projects</a>
       <a class="btn" href="#contact">Get in touch</a>
       <a class="btn" href="files/Kelash-CV.pdf" download="Kelash-CV.pdf" target="_blank" rel="noopener">Download CV</a>
     </div>
@@ -67,9 +87,48 @@
     <div class="ring"></div>
     <!-- PROFILE PHOTO -->
     <div class="face"><img src="images/profile.png" alt="Kelash, Computer Science student and frontend developer"></div>
-    <span class="chip" style="top:2%;left:-4%">HTML</span>
-    <span class="chip" style="top:20%;right:-8%;animation-delay:-1.5s">CSS</span>
-    <span class="chip" style="bottom:12%;left:-10%;animation-delay:-3s">JavaScript</span>
+    <span class="chip" style="top:2%;left:-4%">Data Science</span>
+    <span class="chip" style="top:20%;right:-8%;animation-delay:-1.5s">Excel</span>
+    <span class="chip" style="bottom:12%;left:-10%;animation-delay:-3s">Frontend</span>
+  </div>
+</div></section>
+
+
+<!-- ================= SECTION 2B: DATA SCIENCE FOCUS (first priority) =================
+     - "Where I am heading": your goal in your own words.
+     - "Hands-on with Excel": EDIT these lines so they match what you have really done in Excel.
+     - Learning path cards: change the badge as you progress.
+         class="bdg now"  = Using now      class="bdg next" = Learning next      class="bdg plan" = Planned
+       To add a card, copy one whole <div class="glass dsc rv"> block. -->
+<section id="datascience"><div class="wrap">
+  <h2 class="rv">Data science</h2>
+  <p class="sub rv">My first priority: turning data into clear answers and useful decisions.</p>
+
+  <div class="ab rv">
+    <div class="glass">
+      <h3 class="bt">Where I am heading</h3>
+      <p style="margin-top:0">I want to build my career in Data Science. It’s about using data to find patterns, understand what’s happening, and make better decisions. I’m interested in this field and looking forward to learning and working with real data.</p>
+      <p style="margin-bottom:0">I also have frontend development skills, which can help me present data and results through simple, interactive websites.</p>
+    </div>
+    <div class="glass">
+      <h3 class="bt">Hands-on with Excel</h3>
+      <ul class="ck">
+        <li>Organizing and cleaning data in tables</li>
+        <li>Using formulas and functions for calculations</li>
+        <li>Creating charts to show results clearly</li>
+        <li>Completed the MS Office-365 course at STEP, SAU Tando Jam</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="subh rv">My learning path</h3>
+  <div class="ds">
+    <div class="glass dsc rv"><div class="dic">📊</div><span class="bdg now">Using now</span><h3>Excel and spreadsheets</h3><p>Tables, formulas, charts and organizing data.</p></div>
+    <div class="glass dsc rv"><div class="dic">📐</div><span class="bdg next">Learning next</span><h3>Statistics basics</h3><p>Averages, spread, probability and reading data correctly.</p></div>
+    <div class="glass dsc rv"><div class="dic">🐍</div><span class="bdg next">Learning next</span><h3>Python for data</h3><p>Python with NumPy and pandas to clean and analyse data.</p></div>
+    <div class="glass dsc rv"><div class="dic">🗄️</div><span class="bdg plan">Planned</span><h3>SQL</h3><p>Asking questions of databases with queries.</p></div>
+    <div class="glass dsc rv"><div class="dic">📈</div><span class="bdg plan">Planned</span><h3>Data visualization</h3><p>Dashboards and charts that tell a clear story.</p></div>
+    <div class="glass dsc rv"><div class="dic">🤖</div><span class="bdg plan">Planned</span><h3>Machine learning basics</h3><p>Simple prediction models and how they work.</p></div>
   </div>
 </div></section>
 
@@ -77,18 +136,18 @@
 <!-- ================= SECTION 3: ABOUT =================
      - Edit the two paragraphs in the first box.
      - Numbers on the right: change data-n (the number to count up to). -->
-<section id="about"><div class="wrap">
+<section id="about" class="alt"><div class="wrap">
   <h2 class="rv">About me</h2>
-  <p class="sub rv">A motivated student with a strong foundation in IT and CIT, growing into frontend development.</p>
+  <p class="sub rv">A motivated student with a strong foundation in IT and CIT, aiming for data science and growing as a frontend developer.</p>
   <div class="ab rv">
     <div class="glass">
-      <p style="margin-top:0">I am a Computer Science student with six months of experience as a Computer Operator and Teacher. I learn quickly, and communication, teamwork and problem solving are my core strengths.</p>
-      <p style="margin-bottom:0">I want every project I build to work well and look memorable. I am eager to join a dynamic organization where I can add value with my skills and keep growing.</p>
+      <p style="margin-top:0">I am a Computer Science student with six months of experience as a Computer Operator and Teacher. My main interest is data science, and I learn quickly. Communication, teamwork and problem solving are my core strengths.</p>
+      <p style="margin-bottom:0">Frontend development is my second skill. It lets me build clear, responsive pages for my work and share it well. I am eager to join a dynamic organization where I can add value and keep growing.</p>
     </div>
     <div class="stats">
       <div class="glass stat"><b data-n="88.5" data-s="%">0</b><span>CGPA</span></div>
       <div class="glass stat"><b data-n="6">0</b><span>Months of experience</span></div>
-      <div class="glass stat"><b data-n="5">0</b><span>Projects</span></div>
+      <div class="glass stat"><b data-n="4">0</b><span>Projects</span></div>
       <div class="glass stat"><b data-n="8">0</b><span>Certificates</span></div>
     </div>
   </div>
@@ -98,21 +157,22 @@
 <!-- ================= SECTION 4: SKILLS =================
      Each bar: change the name, the % text and data-w="..." (0 to 100).
      To add a skill, copy one whole <div class="bar"> block. -->
-<section id="skills" class="alt"><div class="wrap">
+<section id="skills"><div class="wrap">
   <h2 class="rv">Skills and languages</h2>
   <p class="sub rv">The tools I use every day.</p>
   <div class="sk rv">
 
-    <!-- Technical skills -->
+    <!-- Technical skills: data skills first, then frontend. Change the % text and data-w together. -->
     <div class="glass">
       <h3 class="bt">Technical skills</h3>
+      <div class="bar"><div><span>MS Excel</span><span>80%</span></div><div class="trk"><i data-w="80"></i></div></div>
+      <div class="bar"><div><span>Data Analysis (learning)</span><span>50%</span></div><div class="trk"><i data-w="50"></i></div></div>
       <div class="bar"><div><span>HTML</span><span>90%</span></div><div class="trk"><i data-w="90"></i></div></div>
       <div class="bar"><div><span>CSS</span><span>85%</span></div><div class="trk"><i data-w="85"></i></div></div>
       <div class="bar"><div><span>JavaScript</span><span>72%</span></div><div class="trk"><i data-w="72"></i></div></div>
-      <div class="bar"><div><span>MS Word</span><span>88%</span></div><div class="trk"><i data-w="88"></i></div></div>
-      <div class="bar"><div><span>MS Excel</span><span>80%</span></div><div class="trk"><i data-w="80"></i></div></div>
-      <div class="bar"><div><span>CIT</span><span>85%</span></div><div class="trk"><i data-w="85"></i></div></div>
       <div class="bar"><div><span>Frontend Development</span><span>78%</span></div><div class="trk"><i data-w="78"></i></div></div>
+      <div class="bar"><div><span>MS Word</span><span>88%</span></div><div class="trk"><i data-w="88"></i></div></div>
+      <div class="bar"><div><span>CIT</span><span>85%</span></div><div class="trk"><i data-w="85"></i></div></div>
     </div>
 
     <!-- Languages -->
@@ -127,9 +187,10 @@
 </div></section>
 
 
-<!-- ================= SECTION 5: EDUCATION =================
-     Each <div class="glass ed"> is one timeline entry. Copy it to add more. -->
-<section id="education"><div class="wrap">
+<!-- ================= SECTION 5: EDUCATION AND EXPERIENCE =================
+     Each <div class="glass ed"> is one timeline entry. Copy it to add more.
+     EXPERIENCE is the second timeline below. Add your employer name and dates there. -->
+<section id="education" class="alt"><div class="wrap">
   <h2 class="rv">Education</h2>
   <p class="sub rv">From matriculation to university.</p>
   <div class="tl rv">
@@ -137,78 +198,93 @@
     <div class="glass ed"><small>2021 - 2023</small><h3>Intermediate</h3><p>GHSS Naukot · Grade A · 78.00% · B.I.S.E Mirpurkhas</p></div>
     <div class="glass ed"><small>2016 - 2021</small><h3>Matriculation</h3><p>GHS Naukot · Grade A-1 · 84.00% · B.I.S.E Mirpurkhas</p></div>
   </div>
+
+  <!-- EXPERIENCE: edit the title, the small line (dates or duration) and the text -->
+  <h3 class="subh rv">Experience</h3>
+  <div class="tl rv">
+    <div class="glass ed"><small>6 months</small><h3>Computer Operator and Teacher</h3><p>Worked as a Computer Operator and taught students. Built strong communication, teamwork and problem-solving skills while helping others learn IT.</p></div>
+  </div>
 </div></section>
 
 
 <!-- ================= SECTION 6: PROJECTS =================
-     4 cards. For each card you can change:
-       - the image:  <img src="images/projects/project-1.jpg" alt="...">
-         (put your screenshot in images/projects/ and write its file name)
-       - the title (<h3>), the description (<p>) and the tags (<span>)
-       - the buttons: to activate a button, add  href="YOUR-LINK" target="_blank" rel="noopener"
-         and delete  aria-disabled="true"
-     To add a 5th project, copy one whole <article> ... </article> block. -->
-<section id="projects" class="alt"><div class="wrap">
+     EASY EDIT: Change each project's title, description, tags and image.
+     For the two buttons, edit the URL inside data-link:
+       Live demo  = your deployed website URL
+       Source code = your GitHub repository URL
+     To add a project, copy one complete <article> card and edit its content.
+     The JavaScript automatically makes the data-link URLs clickable. -->
+<section id="projects"><div class="wrap">
   <h2 class="rv">Projects</h2>
   <p class="sub rv">A few things I have built while learning.</p>
+
+  <!-- PROJECT FILTER: data-f must match a tag written inside the cards (HTML, CSS, JavaScript, SVG...).
+       To add a button, copy one line and change data-f and the text. -->
+  <div class="filters rv" role="group" aria-label="Filter projects">
+    <button class="fl on" type="button" data-f="all">All</button>
+    <button class="fl" type="button" data-f="HTML">HTML</button>
+    <button class="fl" type="button" data-f="CSS">CSS</button>
+    <button class="fl" type="button" data-f="JavaScript">JavaScript</button>
+  </div>
+
   <div class="grid">
 
     <!-- PROJECT 1 -->
-    <article class="glass pc rv">
-      <div class="shot"><img src="images/projects/project-1.png" alt="Screenshot of the Thar Taleem project" loading="lazy"></div>
+    <article class="glass pc rv" data-repo="QR_Code_Generator">
+      <div class="shot"><img src="images/projects/project.png" alt="Screenshot of the QR Code Generator project"></div>
       <div class="pb">
-        <h3>Thar Taleem</h3>
-        <p>Thar Taleem project guidlines for students . Primary school to professional life in roman urdu for all pakistani students.</p>
+        <h3>QR Code Generator</h3>
+        <p>Type any text or link and get a QR code instantly.</p>
         <div class="tg"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-        <a class="btn p" href="https://kelashparkari007-creator.github.io/Thar_Taleem/" target="_blank" rel="noopener">Live demo</a>
-        <a class="btn" href="https://github.com/kelashparkari007-creator/Thar_Taleem.git" target="_blank" rel="noopener">Source code</a>
+        <a class="btn p" data-link="https://kelashparkari007-creator.github.io/QR_Genrator/">Live demo</a>
+        <a class="btn" data-link="https://github.com/kelashparkari007-creator/QR_Genrator.git">Source code</a>
       </div>
     </article>
 
     <!-- PROJECT 2 -->
-    <article class="glass pc rv">
-      <div class="shot"><img src="images/projects/project-2.jpeg" alt="Screenshot of the BioSeq Analyzer project" loading="lazy"></div>
+    <article class="glass pc rv" data-repo="receipt-generator">
+      <div class="shot"><img src="images/projects/project-2.jpg" alt="Screenshot of the Receipt Generator project"></div>
       <div class="pb">
-        <h3>BioSeq Analyzer</h3>
-        <p>Analyze biological sequences with this interactive tool.</p>
-        <div class="tg"><span>Python</span><span>Biopython</span><span>Flask</span><span>HTML</span> <span>CSS</span> <span>Algorithms</span></div>
-        <a class="btn p" href="https://kelash007.pythonanywhere.com/" target="_blank" rel="noopener">Live demo</a>
-        <a class="btn" href="https://github.com/kelashparkari007-creator/BioSeq_Analyzer.git" target="_blank" rel="noopener">Source code</a>
+        <h3>Receipt Generator</h3>
+        <p>Add items and prices to produce a print-ready receipt.</p>
+        <div class="tg"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <a class="btn p" data-link="https://kelashparkari007-creator.github.io/Receipt-Pro/">Live demo</a>
+        <a class="btn" data-link="https://github.com/kelashparkari007-creator/Receipt-Pro.git">Source code</a>
       </div>
     </article>
 
     <!-- PROJECT 3 -->
-    <article class="glass pc rv">
-      <div class="shot"><img src="images/projects/project-3.png" alt="Screenshot of the Interactive Map PK project" loading="lazy"></div>
+    <article class="glass pc rv" data-repo="interactive-map-pk">
+      <div class="shot"><img src="images/projects/project-3.jpg" alt="Screenshot of the Interactive Map PK project"></div>
       <div class="pb">
         <h3>Interactive Map PK</h3>
         <p>An interactive map of Pakistan with details for each region.</p>
-        <div class="tg"><span>SVG</span><span>HTML</span><span>CSS</span> <span>JavaScript</span></div>
-                <a class="btn p" href="https://kelashparkari007-creator.github.io/intractive_map_pk/" target="_blank" rel="noopener">Live demo</a>
-        <a class="btn" href="https://github.com/kelashparkari007-creator/intractive_map_pk.git" target="_blank" rel="noopener">Source code</a>
+        <div class="tg"><span>HTML</span> <span>CSS</span><span>JavaScript</span><span>SVG</span></div>
+        <a class="btn p" data-link="https://kelashparkari007-creator.github.io/intractive_map_pk/">Live demo</a>
+        <a class="btn" data-link="https://github.com/kelashparkari007-creator/intractive_map_pk.git">Source code</a>
       </div>
     </article>
 
     <!-- PROJECT 4 -->
-    <article class="glass pc rv">
-      <div class="shot"><img src="images/projects/project-4.png" alt="Screenshot of the Student Smart Planner project" loading="lazy"></div>
+    <article class="glass pc rv" data-repo="student-smart-planner">
+      <div class="shot"><img src="images/projects/project-4.jpg" alt="Screenshot of the Student Smart Planner project"></div>
       <div class="pb">
         <h3>Student Smart Planner</h3>
         <p>Manage tasks, deadlines and study schedules in one place.</p>
-        <div class="tg"><span>HTML</span> <span>CSS</span><span>Javascript</span></div>
-        <a class="btn p" href="https://kelashparkari007-creator.github.io/Student_Smart_Planer/" target="_blank" rel="noopener">Live demo</a>
-        <a class="btn" href="https://github.com/kelashparkari007-creator/Student_Smart_Planer.git" target="_blank" rel="noopener">Source code</a>
+        <div class="tg"> <span>HTML</span><span>CSS</span><span>JavaScript</span><span>LocalStorage</span></div>
+        <a class="btn p" data-link="https://kelashparkari007-creator.github.io/Student_Smart_Planer/">Live demo</a>
+        <a class="btn" data-link="https://github.com/kelashparkari007-creator/Student_Smart_Planer.git">Source code</a>
       </div>
     </article>
-     <!-- PROJECT 5 -->
-    <article class="glass pc rv">
-      <div class="shot"><img src="images/projects/project-5.png" alt="Screenshot of the QR Generator project" loading="lazy"></div>
+    <!-- PROJECT 5 -->
+    <article class="glass pc rv" data-repo="Thar_Taleem">
+      <div class="shot"><img src="/images/projects/project-5.png" alt="Screenshot of the Thar Taleem project"></div>
       <div class="pb">
-        <h3>QR Generator</h3>
-        <p>Create and customize QR codes for various purposes.</p>
-        <div class="tg"><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
-        <a class="btn p" href="https://kelashparkari007-creator.github.io/QR_Genrator/" target="_blank" rel="noopener">Live demo</a>
-        <a class="btn" href="https://github.com/kelashparkari007-creator/QR_Genrator.git" target="_blank" rel="noopener">Source code</a>
+        <h3>Thar Taleem</h3>
+        <p>An educational website promoting rural education and awareness in Tharparkar.</p>
+        <div class="tg"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <a class="btn p" data-link="https://kelashparkari007-creator.github.io/Thar_Taleem/">Live demo</a>
+        <a class="btn" data-link="https://github.com/kelashparkari007-creator/Thar_Taleem/">Source code</a>
       </div>
     </article>
 
@@ -217,62 +293,63 @@
 
 
 <!-- ================= SECTION 7: CERTIFICATES =================
-     7 cards. For each card you can change:
-       - the image:  <img src="images/certificates/certificate-1.jpg" alt="...">
+     8 cards. For each card you can change:
+       - the image:  <img src="images/certificates/certificate-1.jpeg" alt="...">
          (put the certificate photo in images/certificates/)
        - the title (<b>) and the issuer/date (<span>)
      Clicking a card opens the big image viewer (Section 10).
      To add one more, copy one whole <button> ... </button> block. -->
-<section id="gallery"><div class="wrap">
+<section id="gallery" class="alt"><div class="wrap">
   <h2 class="rv">Certificates</h2>
   <p class="sub rv">Select any certificate to view it larger.</p>
   <div class="gl">
 
     <!-- CERTIFICATE 1 -->
     <button class="glass cert rv" type="button">
-      <div class="ph"><img src="images/certificates/certificate-1.jpeg" alt="CIT Diploma certificate, AL-rehan Academy Naukot" loading="lazy"></div>
+      <div class="ph"><img src="images/certificates/certificate-1.jpeg" alt="CIT Diploma certificate, AL-rehan Academy Naukot"></div>
       <div class="t"><b>CIT Diploma (1 Year)</b><span>AL-rehan Academy Naukot</span></div>
     </button>
 
     <!-- CERTIFICATE 2 -->
     <button class="glass cert rv" type="button">
-      <div class="ph"><img src="images/certificates/certificate-2.jpeg" alt="IT Diploma certificate, GIBCE Mithi" loading="lazy"></div>
+      <div class="ph"><img src="images/certificates/certificate-2.jpeg" alt="IT Diploma certificate, GIBCE Mithi"></div>
       <div class="t"><b>IT Diploma (1 Year)</b><span>GIBCE Mithi</span></div>
     </button>
 
     <!-- CERTIFICATE 3 -->
     <button class="glass cert rv" type="button">
-      <div class="ph"><img src="images/certificates/certificate-3.jpeg" alt="MS Office-365 course certificate, STEP SAU Tando Jam" loading="lazy"></div>
+      <div class="ph"><img src="images/certificates/certificate-3.jpeg" alt="MS Office-365 course certificate, STEP SAU Tando Jam"></div>
       <div class="t"><b>MS Office-365 Course</b><span>STEP, SAU Tando Jam · 2 weeks</span></div>
     </button>
 
     <!-- CERTIFICATE 4 -->
     <button class="glass cert rv" type="button">
-      <div class="ph"><img src="images/certificates/certificate-4.jpeg" alt="CSS Essentials certificate, Cisco Networking Academy" loading="lazy"></div>
+      <div class="ph"><img src="images/certificates/certificate-4.jpeg" alt="CSS Essentials certificate, Cisco Networking Academy"></div>
       <div class="t"><b>CSS Essentials</b><span>Cisco Networking Academy · Dec 11, 2025</span></div>
     </button>
 
     <!-- CERTIFICATE 5 -->
     <button class="glass cert rv" type="button">
-      <div class="ph"><img src="images/certificates/certificate-5.jpeg" alt="HTML Essentials certificate, Cisco Networking Academy" loading="lazy"></div>
+      <div class="ph"><img src="images/certificates/certificate-5.jpeg" alt="HTML Essentials certificate, Cisco Networking Academy"></div>
       <div class="t"><b>HTML Essentials</b><span>Cisco Networking Academy · Nov 10, 2025</span></div>
     </button>
 
     <!-- CERTIFICATE 6 (empty slot: replace title, issuer and picture) -->
     <button class="glass cert rv" type="button">
-      <div class="ph"><img src="images/certificates/certificate-6.jpeg" alt="Certificate 6" loading="lazy"></div>
-      <div class="t"><b>Certificate title</b><span>STEP SAU Tando Jam · May 7, 2026</span></div>
+      <div class="ph"><img src="images/certificates/certificate-6.jpeg" alt="Certificate 6"></div>
+      <div class="t"><b>Certificate title</b><span>Issuer and date</span></div>
     </button>
 
     <!-- CERTIFICATE 7 (empty slot: replace title, issuer and picture) -->
     <button class="glass cert rv" type="button">
-      <div class="ph"><img src="images/certificates/certificate-7.jpeg" alt="Certificate 7" loading="lazy"></div>
-      <div class="t"><b>Certificate title</b><span>Intermediate Category March 6, 2026</span></div>
+      <div class="ph"><img src="images/certificates/certificate-7.jpeg" alt="Certificate 7"></div>
+      <div class="t"><b>Certificate title</b><span>Issuer and date</span></div>
     </button>
-        <!-- CERTIFICATE 8 -->
+
+    <!-- CERTIFICATE 8 (empty slot: replace title, issuer and picture) -->
     <button class="glass cert rv" type="button">
-      <div class="ph"><img src="images/certificates/certificate-8.jpeg" alt="Certificate 8" loading="lazy"></div>
-      <div class="t"><b>Certificate title</b><span>Coursera . May 14,2026</span></div>
+      <div class="ph"><img src="images/certificates/certificate-8.jpeg" alt="Certificate 8"></div>
+      <div class="t"><b>Certificate title</b><span>Issuer and date</span></div>
     </button>
 
   </div>
@@ -295,14 +372,15 @@
       <a class="ci" href="https://wa.me/923311248234" target="_blank" rel="noopener"><span>💬</span><div><small>WhatsApp</small><b>+92 331 1248234</b></div></a>
       <a class="ci" href="tel:+923311248234"><span>📞</span><div><small>Phone</small><b>+92331-1248234</b></div></a>
       <div class="ci"><span>📍</span><div><small>Location</small><b>Naukot, Sindh, Pakistan</b></div></div>
-            <!-- SOCIAL MEDIA: replace the two links with your own profile links -->
+
+      <!-- SOCIAL MEDIA: replace the two links with your own profile links -->
       <h3 class="sm-t">Find me on</h3>
       <div class="social">
-        <a class="sc fb" href="https://www.facebook.com/share/19VyQS6AqC/" target="_blank" rel="noopener" aria-label="Facebook profile">
+        <a class="sc fb" href="https://www.facebook.com/YOUR-PROFILE" target="_blank" rel="noopener" aria-label="Facebook profile">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
           <span>Facebook</span>
         </a>
-        <a class="sc li" href="https://www.linkedin.com/in/kelash-parkari-44166b372" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+        <a class="sc li" href="https://www.linkedin.com/in/YOUR-PROFILE" target="_blank" rel="noopener" aria-label="LinkedIn profile">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg>
           <span>LinkedIn</span>
         </a>
@@ -315,7 +393,7 @@
         <div><b>Contact Kelash | Professional Inquiry Form</b><small>The official Google Form. Your answer is saved for me directly.</small></div>
         <a class="btn p" href="https://docs.google.com/forms/d/e/1FAIpQLSfygOYn1qNkSZBoFGVqX5vgCUGLO9MKt8VzvsGAL2Jo5YLuxg/viewform" target="_blank" rel="noopener">Open the form</a>
       </div>
-      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfygOYn1qNkSZBoFGVqX5vgCUGLO9MKt8VzvsGAL2Jo5YLuxg/viewform?embedded=true" title="Contact form" loading="lazy">Loading…</iframe>
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfygOYn1qNkSZBoFGVqX5vgCUGLO9MKt8VzvsGAL2Jo5YLuxg/viewform?embedded=true" title="Contact form">Loading…</iframe>
     </div>
 
   </div>
@@ -325,12 +403,18 @@
 
 
 <!-- ================= SECTION 9: FOOTER ================= -->
-<footer class="dk">© Kelash · Computer Science Student · Naukot, Sindh, Pakistan</footer>
+<footer class="dk">© Kelash · Computer Science Student · Aspiring Data Scientist · Naukot, Sindh, Pakistan</footer>
 
 
 <!-- ================= SECTION 10: IMAGE VIEWER =================
      Popup for certificates. Filled automatically by js/main.js. No edits needed. -->
 <div id="lb" role="dialog" aria-modal="true"><div class="glass box"><div class="ph" id="lbph"></div><h3 id="lbt" style="margin-top:14px;font-size:1.1rem"></h3><p id="lbs" style="color:var(--mute);margin:4px 0 0"></p></div></div>
+
+<!-- WHATSAPP FLOATING BUTTON (always visible, bottom right).
+     To change the first message, edit the text after ?text= -->
+<a class="wa" href="https://wa.me/923311248234?text=Hello%20Kelash%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener" aria-label="Chat with Kelash on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
 
 <script src="js/main.js"></script>
 </body>
